@@ -1,0 +1,21 @@
+<div class="container">
+    <div class="row">
+        <div class="button block-1" onclick="sendPost('1')">
+            <text class="button-text">1</text>
+        </div>
+        <div class="button block-2" onclick="sendPost('2')">
+            <text class="button-text">2</text>
+        </div>
+    </div>
+    <text class="title">
+        {{ title }}
+    </text>
+    <div class="row">
+        <div class="button block-3" onclick="sendPost('3')">
+            <text class="button-text">3</text>
+        </div>
+        <div class="button block-4" onclick="sendPost('4')">
+            <text class="button-text">4</text>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\D\\.ohos\\config\\default_MyGT6_3__4haAB8vKgRziR0EKmN3MkOISggJDOxk8OBt6bigQ84=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B38ACC3DD3CD72B8AA2E1CBB925025F9079094B331E33A43CC8974DB0A26360418C429CC4330B39",
+          "profile": "C:\\Users\\D\\.ohos\\config\\default_MyGT6_3__4haAB8vKgRziR0EKmN3MkOISggJDOxk8OBt6bigQ84=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\D\\.ohos\\config\\default_MyGT6_3__4haAB8vKgRziR0EKmN3MkOISggJDOxk8OBt6bigQ84=.p12",
+          "storePassword": "0000001BDC2F4FF0A8DE1ADD2A55A35521C7CD6145A045EF53C41150E76CF4B6D17BFDF67C8677467B4BE2"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.1(24)",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": false
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

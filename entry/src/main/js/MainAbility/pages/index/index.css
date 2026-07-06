@@ -1,0 +1,42 @@
+.container {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+}
+
+.row {
+  width: 100%;
+  height: 50%;
+  flex-direction: row;
+}
+
+.button {
+  width: 50%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.button-text {
+  font-size: 35px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Разные цвета для блоков, чтобы видеть границы */
+.block-1 {
+  background-color: #3b5998;
+}
+.block-2 {
+  background-color: #41b883;
+}
+.block-3 {
+  background-color: #dd4b39;
+}
+.block-4 {
+  background-color: #f39c12;
+}
+
+.title {
+  text-align: center;
+}
